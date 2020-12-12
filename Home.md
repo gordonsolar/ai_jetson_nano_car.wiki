@@ -4,4 +4,5 @@ The goal of this project is to realize an autonomous model car using deep learni
 Autonomous here means, that the car is able to follow a line, follow a path, turn left/right on a crossroad, avoid obstacles ...
 In the current status of the project, the model car is able to follow a line using a not so very deep neural network. Training data is obtained during manual remote steering of the car.
 
-![](/home/tom/rc_car_bosch/ai_jetson_nano_car_lego.jpg)
+![](https://github.com/gordonsolar/ai_jetson_nano_car/blob/master/ai_jetson_nano_car_lego.jpg)
+
